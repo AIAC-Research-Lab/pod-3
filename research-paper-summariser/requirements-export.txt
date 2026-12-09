@@ -1,0 +1,2 @@
+# PDF rendering dependency, included by the integrated app requirements.
+reportlab>=4,<5

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+.streamlit/secrets.toml
+data/uploads/
+output/
+
+# Isolated PR reviews and local validation downloads.
+.pr-review/
